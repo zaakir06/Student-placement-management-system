@@ -1,0 +1,21 @@
+.student-input{
+    box-sizing: border-box;
+    width: 300px;
+    padding: 10px;
+    border:1px solid #d1d5db;
+    border-radius: 6px;
+    width: 300px;
+    margin-bottom: 10px;
+}
+.student-input,label{
+    display: block;
+    margin-bottom: 8px;
+}
+.student-input:hover{
+    background-color: #9ca3af;
+}
+.student-input:focus{
+    outline: none;
+    border-color: #2563eb;
+}
+
